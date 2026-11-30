@@ -4,6 +4,7 @@
 
 [![CI](https://github.com/alianisreyesr/data-integrity-case-file/actions/workflows/ci.yml/badge.svg)](https://github.com/alianisreyesr/data-integrity-case-file/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/alianisreyesr/data-integrity-case-file/actions/workflows/codeql.yml/badge.svg)](https://github.com/alianisreyesr/data-integrity-case-file/actions/workflows/codeql.yml)
+[![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-Active%20Portfolio%20Project-2E7D32?style=flat-square)](https://github.com/alianisreyesr/data-integrity-case-file)
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.141-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
