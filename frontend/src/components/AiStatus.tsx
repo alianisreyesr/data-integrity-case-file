@@ -14,10 +14,24 @@ const labelByStatus: Record<AiStatus["status"], string> = {
   service_unavailable: "AI unavailable",
 };
 
+const DEMO_MODE =
+  typeof import.meta !== "undefined" &&
+  (import.meta as { env?: { VITE_DEMO_MODE?: string } }).env?.VITE_DEMO_MODE === "true";
+
 export default function AiStatus() {
   const [status, setStatus] = useState<AiStatus | null>(null);
 
   async function refreshStatus() {
+    if (DEMO_MODE) {
+      setStatus({
+        status: "ready",
+        configured_model: "llama3.2:3b",
+        service_available: true,
+        model_available: true,
+        message: "Synthetic AI triage ready in static demo mode.",
+      });
+      return;
+    }
     try {
       const response = await fetch("/api/ai/status");
       if (!response.ok) throw new Error("Unable to load AI status");
