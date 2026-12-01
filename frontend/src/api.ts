@@ -13,9 +13,13 @@ import type {
   AiSuggestionReviewCreate,
   AiSuggestionReviewResult,
 } from "./types";
+import { demoApi } from "./demoApi";
 import { UserFacingError, messageForApiFailure } from "./errors";
 
 const BASE = "/api";
+const DEMO_MODE =
+  typeof import.meta !== "undefined" &&
+  (import.meta as { env?: { VITE_DEMO_MODE?: string } }).env?.VITE_DEMO_MODE === "true";
 
 /**
  * Optional API key for local `vite dev` only (VITE_API_KEY). Production builds
@@ -58,7 +62,7 @@ async function request<T>(path: string, options: RequestInit = {}): Promise<T> {
   return response.json() as Promise<T>;
 }
 
-export const api = {
+const liveApi = {
   health: () => request<{ status: string; data_boundary: string }>("/health"),
   summary: () => request<Summary>("/summary"),
   listCases: (status?: string) =>
@@ -107,3 +111,5 @@ export const api = {
       headers: { "x-actor": actor },
     }),
 };
+
+export const api = DEMO_MODE ? demoApi : liveApi;
