@@ -31,9 +31,16 @@
 
 ## Portfolio preview
 
-| Investigation summary | Synthetic case library |
-|---|---|
-| ![Synthetic data-integrity investigation metrics](docs/assets/dashboard.png) | ![Synthetic data-integrity case library](docs/assets/cases.png) |
+<table width="100%">
+  <tr>
+    <td width="50%" align="center"><b>Investigation summary</b></td>
+    <td width="50%" align="center"><b>Synthetic case library</b></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/assets/dashboard.png" alt="Synthetic data-integrity investigation metrics" /></td>
+    <td width="50%"><img src="docs/assets/cases.png" alt="Synthetic data-integrity case library" /></td>
+  </tr>
+</table>
 
 See the [case study](docs/CASE_STUDY.md) for the business problem, users, decisions, evidence, and production boundary.
 
