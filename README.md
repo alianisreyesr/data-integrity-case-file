@@ -4,8 +4,9 @@
 
 [![CI](https://github.com/alianisreyesr/data-integrity-case-file/actions/workflows/ci.yml/badge.svg)](https://github.com/alianisreyesr/data-integrity-case-file/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/alianisreyesr/data-integrity-case-file/actions/workflows/codeql.yml/badge.svg)](https://github.com/alianisreyesr/data-integrity-case-file/actions/workflows/codeql.yml)
+[![Release](https://img.shields.io/badge/Release-v1.0.0-2E7D32?style=flat-square)](https://github.com/alianisreyesr/data-integrity-case-file/releases/tag/v1.0.0)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-0284c7?style=flat-square&logo=githubpages&logoColor=white)](https://alianisreyesr.github.io/data-integrity-case-file/)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Active%20Portfolio%20Project-2E7D32?style=flat-square)](https://github.com/alianisreyesr/data-integrity-case-file)
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.141-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
@@ -18,7 +19,7 @@
 
 *ALCOA+ gap analysis, evidence linking and CAPA readiness for data integrity investigations — prototype (synthetic data only)*
 
-[Screenshots](#portfolio-preview) · [Quick start](#quick-start) · [Case study](docs/CASE_STUDY.md) · [Investigation playbook](docs/INVESTIGATION_PLAYBOOK.md) · [AI Assistant](docs/AI_ASSISTANT.md) · [Security](SECURITY.md)
+[**Live Demo**](https://alianisreyesr.github.io/data-integrity-case-file/) · [Screenshots](#portfolio-preview) · [Quick start](#quick-start) · [Case study](docs/CASE_STUDY.md) · [Investigation playbook](docs/INVESTIGATION_PLAYBOOK.md) · [AI Assistant](docs/AI_ASSISTANT.md) · [Security](SECURITY.md)
 
 </div>
 
