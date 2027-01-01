@@ -2,9 +2,9 @@
 pytest==8.4.2
 pytest-asyncio==0.26.0
 pytest-cov==7.1.0
-coverage[toml]==7.17.5
+coverage[toml]==7.18.0
 
 # Linting / typing / dependency audit
-ruff==0.17.6
-mypy==2.4.1
+ruff==0.17.8
+mypy==2.5.0
 pip-audit==2.10.1
